@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reserva de visita guiada</title>
+</head>
+<body style="background-color: lightgreen; text-align: center; font-family: Georgia, 'Times New Roman', Times, serif;">
+    <h1 style="color: blue;">Reserva tu visita guiada por Algeciras</h1>
+    <form action="#">
+        <fieldset style="max-width: 500px; margin: auto;">
+            <legend>Datos de reserva</legend>
+            <label>Nombre <input type="text" name="nombre" required></label><br><br>
+            <label>Correo <input type="email" name="email" required></label><br><br>
+            <label>Fecha <input type="date" name="fecha" required></label><br><br>
+            <p>Turno</p>
+            <label><input type="radio" name="turno" value="mañana" required> Mañana</label>
+            <label><input type="radio" name="turno" value="tarde" required> Tarde</label><br><br>
+            <label>Ganas de caminar (1 poco - 10 mucho)
+                <input type="range" name="nivel" min="1" max="10" value="5" aria-describedby="ayuda">
+            </label><br>
+            <small id="ayuda">Elige un nivel aproximado.</small><br><br>
+            <label><input type="checkbox" name="ingles"> Quiero guía en inglés</label>
+        </fieldset>
+        <br>
+        <button type="submit">Reservar</button>
+    </form>
+    <br><a href="index.html" style="font-family: Georgia, serif;">Volver al índice</a>
+</body>
+</html>

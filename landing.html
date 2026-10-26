@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Próximamente</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        :root { --principal: red; }
+        * { box-sizing: border-box; }
+        body { display: flex; flex-direction: column; align-items: center; justify-content: center;
+               text-align: center; height: 100vh; margin: 0; padding: 1rem; background-color: lightyellow; font-family: Georgia, 'Times New Roman', Times, serif; }
+        h1 { font-size: 3rem; margin: 0.5rem 0; }
+        p { font-size: 1.25rem; margin: 0 0 1.5rem; }
+        button { display: flex; align-items: center; gap: 0.6rem; padding: 0.8rem 1.6rem; font-size: 1rem;
+                 border: none; background-color: var(--principal); color: white; cursor: pointer;
+                 transition: transform 0.3s; }
+        button:hover, button:focus { transform: scale(1.05); }
+        @media (prefers-reduced-motion: reduce) { button { transition: none; } }
+    </style>
+</head>
+<body>
+    <h1>Mi siguiente blog está en construcción</h1>
+    <p>Déjame avisarte cuando lo abra</p>
+    <button><i class="fa-regular fa-bell"></i> Avísame</button>
+    <br>
+    <a href="index.html" style="font-family: Georgia, serif;">Volver al índice</a>
+</body>
+</html>

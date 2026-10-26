@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Página no encontrada</title>
+    <style>
+        @keyframes flotar {
+            0% { transform: translateY(0); opacity: 0; }
+            50% { opacity: 1; }
+            100% { transform: translateY(-8px); opacity: 0; }
+        }
+        body { display: flex; flex-direction: column; justify-content: center; align-items: center;
+               min-height: 100vh; margin: 0; background-color: lightpink; font-family: Georgia, 'Times New Roman', Times, serif; }
+        h1 { font-size: 4rem; margin: 0; animation: flotar 1.5s ease-out forwards; }
+        a { margin-top: 1.5rem; border: 1px solid black; padding: 0.6rem 1.2rem; color: black;
+            text-decoration: none; transition: background-color 0.3s; }
+        a:hover, a:focus { background-color: black; color: white; }
+    </style>
+</head>
+<body>
+    <h1>404</h1>
+    <p>Esta página se la llevó el levante</p>
+    <a href="index.html">Volver al índice</a>
+</body>
+</html>

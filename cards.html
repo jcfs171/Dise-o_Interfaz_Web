@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lugares de Algeciras</title>
+    <style>
+        body { background-color: lavender; text-align: center; font-family: Georgia, 'Times New Roman', Times, serif; margin: 1rem; }
+        .contenedor { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+        .card { border: 3px solid; padding: 1rem; background-color: white; }
+        [data-category="historia"] { border-color: brown; }
+        [data-category="playa"] { border-color: blue; }
+        [data-category="naturaleza"] { border-color: green; }
+        .tipo { font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1 style="color: red;">Lugares de Algeciras</h1>
+    <div class="contenedor">
+        <article class="card" data-category="historia">
+            <h2>Plaza Alta</h2>
+            <p class="tipo">Historia</p>
+            <p>Plaza antigua en el centro, junto a la iglesia de la Palma.</p>
+        </article>
+        <article class="card" data-category="playa">
+            <h2>Playa de Getares</h2>
+            <p class="tipo">Playa</p>
+            <p>Playa de la bahía, tranquila y con vistas al Peñón.</p>
+        </article>
+        <article class="card" data-category="naturaleza">
+            <h2>Los Alcornocales</h2>
+            <p class="tipo">Naturaleza</p>
+            <p>Parque natural con bosque de alcornoques y rutas para andar.</p>
+        </article>
+    </div>
+    <br><a href="index.html" style="font-family: Georgia, serif;">Volver al índice</a>
+</body>
+</html>
