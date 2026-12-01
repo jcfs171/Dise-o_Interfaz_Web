@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Librería Online - Carrito</title>
+  <!-- Bootstrap 4 CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <!-- CSS propio -->
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- Navbar de Bootstrap -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Librería Online</a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Mostrar menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ml-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Inicio</a>
+          </li>
+          <li class="nav-item active">
+            <a class="nav-link" href="carrito.html">Carrito</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="factura.html">Factura y envío</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container mt-4">
+
+    <!-- PLANTILLA/COMPONENTE: Breadcrumb -->
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Carrito</li>
+      </ol>
+    </nav>
+
+    <h1 class="seccion-titulo">Carrito de compra</h1>
+
+    <div class="row">
+      <div class="col-lg-8 mb-4">
+        <!-- PLANTILLA/COMPONENTE: Tabla de Bootstrap -->
+        <div class="table-responsive">
+          <table class="table table-bordered table-hover tabla-carrito">
+            <thead>
+              <tr>
+                <th>Libro</th>
+                <th>Precio</th>
+                <th>Cantidad</th>
+                <th>Total</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Don Quijote de la Mancha</td>
+                <td>14,95 €</td>
+                <td>1</td>
+                <td>14,95 €</td>
+              </tr>
+              <tr>
+                <td>Introducción a la Ciencia</td>
+                <td>18,50 €</td>
+                <td>1</td>
+                <td>18,50 €</td>
+              </tr>
+              <tr>
+                <td>Mundos de Fantasía</td>
+                <td>21,00 €</td>
+                <td>1</td>
+                <td>21,00 €</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <a href="index.html" class="btn btn-outline-secondary">Seguir comprando</a>
+      </div>
+
+      <div class="col-lg-4 mb-4">
+        <!-- Resumen del pedido con utilidades de Bootstrap -->
+        <div class="resumen-box shadow-sm">
+          <h4>Resumen del pedido</h4>
+          <p class="d-flex justify-content-between">
+            <span>Subtotal:</span>
+            <span>54,45 €</span>
+          </p>
+          <p class="d-flex justify-content-between">
+            <span>Envío:</span>
+            <span>0,00 €</span>
+          </p>
+          <hr>
+          <p class="d-flex justify-content-between font-weight-bold">
+            <span>Total:</span>
+            <span>54,45 €</span>
+          </p>
+          <a href="factura.html" class="btn btn-success btn-block">Finalizar compra</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Librería Online - Trabajo de Bootstrap (DAW)</p>
+    </div>
+  </footer>
+
+  <!-- Scripts de Bootstrap 4 -->
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
